@@ -1,8 +1,8 @@
 # 👋 Hi, I'm **Alrisky Lismanto**  
-### *Frontend Developer | React & Next.js Enthusiast*  
+### *Frontend Developer | React & Next.js | Bun & Hono | AI Engineering*  
 📍 **Tangerang, Indonesia**  
 
-I build scalable, performant web apps with a focus on clean UI and seamless UX. Passionate about modern frontend tech and API-driven development.  
+I build scalable, performant web apps with a focus on clean UI and seamless UX. Passionate about modern frontend tech, fast API-driven backends with Bun and Hono, and building AI-powered products.  
 
 ---
 
@@ -15,6 +15,8 @@ I build scalable, performant web apps with a focus on clean UI and seamless UX. 
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwind-css&logoColor=white)  
 
 **Backend:**  
+![Bun](https://img.shields.io/badge/Bun-000000?style=flat&logo=bun&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat&logo=hono&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)  
@@ -22,6 +24,21 @@ I build scalable, performant web apps with a focus on clean UI and seamless UX. 
 **Database:**  
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)  
+
+**AI Engineering:**  
+![Anthropic](https://img.shields.io/badge/Anthropic_API-D97757?style=flat&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
+![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat&logo=vercel&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)  
+
+---
+
+### 🤖 **What I'm Working On**  
+
+- ⚡ Building fast, type-safe APIs with **Bun + Hono**  
+- 🧠 **AI Engineering:** LLM integration, prompt design, RAG pipelines, and tool/function calling  
+- 💬 Streaming AI chat interfaces with **Next.js** and the Vercel AI SDK  
+- 🔍 Embeddings and vector search with PostgreSQL (pgvector)  
 
 ---
 
